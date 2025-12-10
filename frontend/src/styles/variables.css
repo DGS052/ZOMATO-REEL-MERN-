@@ -1,0 +1,57 @@
+:root {
+    /* Light Mode Palette - Clean, Minimal, Premium */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-input: #ffffff;
+
+    --text-primary: #1c1c1c;
+    --text-secondary: #666666;
+    --text-muted: #999999;
+
+    --primary-color: #ef4f5f;
+    /* Zomato Red-ish */
+    --primary-hover: #d33848;
+
+    --border-color: #e8e8e8;
+    --border-focus: #ef4f5f;
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+
+    --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        /* Dark Mode Palette - Sleek, High Contrast */
+        --bg-primary: #121212;
+        --bg-secondary: #1e1e1e;
+        --bg-input: #2a2a2a;
+
+        --text-primary: #ffffff;
+        --text-secondary: #b0b0b0;
+        --text-muted: #707070;
+
+        --primary-color: #ff5261;
+        --primary-hover: #ff7682;
+
+        --border-color: #333333;
+        --border-focus: #ff5261;
+
+        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+        --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
